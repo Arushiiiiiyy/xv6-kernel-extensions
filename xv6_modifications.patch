@@ -1,0 +1,19 @@
+diff --git a/.DS_Store b/.DS_Store
+index 0e135b3..2763545 100644
+Binary files a/.DS_Store and b/.DS_Store differ
+diff --git a/.vscode/settings.json b/.vscode/settings.json
+index f01a16a..62b22dd 100644
+--- a/.vscode/settings.json
++++ b/.vscode/settings.json
+@@ -1,5 +1,6 @@
+ {
+     "files.associations": {
+-        "log_add.h": "c"
++        "log_add.h": "c",
++        "spinlock.h": "c"
+     }
+ }
+\ No newline at end of file
+diff --git a/mini-project1/.DS_Store b/mini-project1/.DS_Store
+index 6b857a2..1e1121e 100644
+Binary files a/mini-project1/.DS_Store and b/mini-project1/.DS_Store differ
